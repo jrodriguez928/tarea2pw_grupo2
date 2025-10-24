@@ -1,0 +1,55 @@
+body {
+    font-family: "Open Sans", "Helvetica Neue", sans-serif;
+    background-color: #f4f6f9; /* Fondo blanco, como el de primefaces */
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.ui-menubar {
+    border: none;
+    background-color: #007bff; /* Azul de primefaces */
+    color: #ffffff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.ui-menubar .ui-menuitem-link {
+    color: #ffffff !important;
+}
+
+.ui-menubar .ui-menuitem-link:hover {
+    background-color: #0056b3 !important;
+}
+
+.ui-panelgrid.ui-panelgrid-blank .ui-grid-col-2,
+.ui-panelgrid.ui-panelgrid-blank .ui-grid-col-10 {
+    padding: 0.5em 0.75em;
+}
+
+.ui-messages {
+    margin-bottom: 1em;
+}
+
+.ui-card-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1em;
+}
+
+.ui-button {
+    background-color: #007bff !important;
+    border-color: #007bff !important;
+    color: #ffffff !important;
+}
+
+.ui-button:hover {
+    background-color: #0056b3 !important;
+    border-color: #0056b3 !important;
+}

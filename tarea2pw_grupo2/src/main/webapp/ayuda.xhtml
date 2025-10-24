@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:p="http://primefaces.org/ui">
+<h:head>
+    <title>Cajero Automático - Ayuda</title>
+</h:head>
+<h:body>
+    <ui:composition template="/WEB-INF/templates/template.xhtml">
+        <ui:define name="content">
+            <div class="ui-g-12">
+                <p:card title="Ayuda y Contacto" style="margin-bottom:2em">
+                    <h3>Integrantes del Grupo #2:</h3>
+                    <p:panelGrid columns="2" layout="grid" styleClass="ui-panelgrid-blank ui-fluid">
+                        <p:outputLabel value="Nombre:" style="font-weight: bold;"/>
+                        <p:outputLabel value="Número de Cuenta:" style="font-weight: bold;"/>
+
+                        <p:outputLabel value="Lisbeth Gabriela Martínez Martínez"/>
+                        <p:outputLabel value="2024-1006-0974"/>
+
+                        <p:outputLabel value="Anyi Nicol Reyes Pérez"/>
+                        <p:outputLabel value="2024-1006-0967"/>
+
+                        <p:outputLabel value="Darwin R. Oliva"/>
+                        <p:outputLabel value="2021-1002-0297"/>
+
+                        <p:outputLabel value="Merari Abigail Valle"/>
+                        <p:outputLabel value="2024-1006-0982"/>
+
+                        <p:outputLabel value="José Tomás Izaguirre"/>
+                        <p:outputLabel value="2023-2001-0064"/>
+
+                        <p:outputLabel value="Joseph Rodriguez"/>
+                        <p:outputLabel value="2024-2001-0081"/>
+                    </p:panelGrid>
+                </p:card>
+            </div>
+        </ui:define>
+    </ui:composition>
+</h:body>
+</html>
